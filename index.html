@@ -3,142 +3,1238 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kinjal Nayak | Academic Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kinjal Nayak | Epidemiologist & Health Data Scientist</title>
+
+<meta name="description" content="Academic and research portfolio of Kinjal Nayak, Epidemiologist and Health Data Scientist.">
 
 <style>
+:root {
+    --navy: #193449;
+    --teal: #176b70;
+    --muted: #607080;
+    --border: #e0e7eb;
+    --background: #f7f9fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 130px;
+}
+
 body {
-    font-family: Arial, sans-serif;
     margin: 0;
-    background: #f8fafb;
-    color: #243746;
-    line-height: 1.7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: #263746;
+    font-size: 16px;
+    line-height: 1.75;
 }
-header {
-    background: #174c58;
-    color: white;
-    padding: 60px 25px;
-    text-align: center;
-}
-h1 {
-    font-size: 42px;
-    margin: 0;
-}
-nav {
-    background: white;
-    padding: 18px;
-    text-align: center;
-    border-bottom: 1px solid #ddd;
-}
-nav a {
-    color: #174c58;
-    margin: 12px;
+
+a {
+    color: var(--teal);
     text-decoration: none;
 }
-section {
-    max-width: 950px;
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    background: #ffffff;
+    padding: 65px 25px 45px;
+    border-bottom: 1px solid var(--border);
+}
+
+.hero {
+    max-width: 1050px;
     margin: auto;
-    padding: 35px 25px;
 }
-h2 {
-    color: #174c58;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 10px;
+
+.eyebrow {
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
-.projects {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 20px;
+
+h1 {
+    font-size: clamp(36px, 6vw, 54px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    color: var(--navy);
+    margin: 15px 0;
 }
-.card {
-    background: white;
-    padding: 24px;
-    border-radius: 8px;
-    border-top: 4px solid #174c58;
-    box-shadow: 0 2px 8px #00000010;
+
+.subtitle {
+    font-size: 23px;
+    font-weight: 500;
+    color: var(--teal);
+    margin-bottom: 20px;
 }
-footer {
-    text-align: center;
-    background: #174c58;
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 14px;
+}
+
+nav {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-inner {
+    max-width: 1100px;
+    margin: auto;
+    padding: 16px 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 23px;
+}
+
+nav a {
     color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
     padding: 25px;
+}
+
+section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 35px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 27px;
+    color: var(--navy);
+    margin: 0 0 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--teal);
+}
+
+h3 {
+    font-size: 19px;
+    color: var(--navy);
+    margin: 10px 0 6px;
+}
+
+p {
+    margin: 8px 0 15px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0 25px;
+}
+
+.tag {
+    background: #edf5f5;
+    color: var(--teal);
+    border: 1px solid #d6e6e6;
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.entry {
+    border-left: 3px solid var(--teal);
+    padding-left: 20px;
+    margin: 25px 0;
+}
+
+.entry p {
+    margin: 5px 0;
+}
+
+details {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+summary {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 18px;
+    background: #f7fafb;
+}
+
+.publication-list {
+    padding: 0 22px;
+}
+
+.publication {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.publication:last-child {
+    border-bottom: none;
+}
+
+.publication-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.authors {
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.journal {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--muted);
+}
+
+.doi {
+    display: inline-block;
+    font-size: 12px;
+    border: 1px solid var(--teal);
+    padding: 3px 10px;
+    margin-top: 8px;
+    border-radius: 4px;
+}
+
+.award {
+    border-left: 3px solid #b49a58;
+    background: #faf9f5;
+    padding: 18px 22px;
+    margin: 15px 0;
+}
+
+.role {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.role:last-child {
+    border-bottom: none;
+}
+
+.role strong {
+    color: var(--navy);
+}
+
+footer {
+    background: var(--navy);
+    color: white;
+    padding: 35px 25px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer a {
+    color: #d3eeee;
+}
+
+@media(max-width: 650px) {
+    header {
+        padding: 35px 20px;
+    }
+
+    .subtitle {
+        font-size: 19px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    .nav-inner {
+        gap: 10px 16px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<header>
-<h1>Kinjal Nayak</h1>
-<p>BDS, MPH | PhD Candidate in Clinical Epidemiology</p>
-<p>Clinical Epidemiology · Health Services Research · Population Health</p>
+<!-- PROFESSIONAL HEADER -->
+
+<header id="home">
+<div class="hero">
+
+<div class="eyebrow">
+Academic & Research Portfolio
+</div>
+
+<h1>KINJAL NAYAK</h1>
+
+<div class="subtitle">
+Epidemiologist | Health Data Scientist
+</div>
+
+<div class="contact">
+
+<a href="mailto:drkinjalnayak@gmail.com">
+drkinjalnayak@gmail.com
+</a>
+
+<a href="tel:+13305524828">
+330-552-4828
+</a>
+
+<a href="https://www.linkedin.com/in/kinjal-nayak/"
+target="_blank" rel="noopener">
+LinkedIn ↗
+</a>
+
+<a href="https://bit.ly/43IPcgb"
+target="_blank" rel="noopener">
+Google Scholar ↗
+</a>
+
+</div>
+</div>
 </header>
 
+<!-- NAVIGATION -->
+
 <nav>
-<a href="#about">About</a>
+<div class="nav-inner">
+
+<a href="#home">Home</a>
 <a href="#research">Research</a>
+<a href="#methods">Methods & Skills</a>
 <a href="#education">Education</a>
+<a href="#teaching">Teaching</a>
 <a href="#publications">Publications</a>
-<a href="#roles">Roles & Leadership</a>
+<a href="#presentations">Presentations</a>
+<a href="#honors">Honors</a>
+<a href="#roles">Leadership</a>
+
+</div>
 </nav>
 
-<section id="about">
-<h2>About Me</h2>
-<p>I am a clinical epidemiology researcher with interests in injury and trauma epidemiology, health services and outcomes research, mental health, substance use, and population health.</p>
+<main>
 
-<p>My research focuses on applying epidemiological methods and large-scale healthcare data to understand clinical outcomes, healthcare disparities, and public health challenges.</p>
-</section>
+<!-- RESEARCH EXPERIENCE -->
 
 <section id="research">
-<h2>Research Interests</h2>
 
-<div class="projects">
+<h2>Research Experience</h2>
 
-<div class="card">
-<h3>Injury & Trauma Epidemiology</h3>
-<p>Injury severity, clinical outcomes, mortality, and healthcare utilization.</p>
-</div>
+<p>
+My research experience spans injury and trauma epidemiology,
+substance use disorders, mental and behavioral health,
+health services research, program evaluation, and global
+population health. As a Senior Collaborator with the Global
+Burden of Disease (GBD) Study at the Institute for Health
+Metrics and Evaluation (IHME), I contribute to international
+research on disease burden and health disparities.
+</p>
 
-<div class="card">
-<h3>Health Services Research</h3>
-<p>Healthcare delivery, hospitalization, clinical outcomes, and healthcare costs.</p>
-</div>
+<p>
+My previous research includes collaborations with the Ohio
+State Highway Patrol, Ohio Department of Public Safety,
+Akron Children’s Hospital, University Hospitals Portage
+Medical Center, and the City of Kent Health Department.
+These projects have focused on substance-involved fatalities,
+impaired driving, opioid use disorder outcomes, tobacco
+control, pediatric resident well-being, early childhood
+program evaluation, and health-risk behaviors.
+I have also contributed to research supported by the PEG
+Foundation and the Ohio Department of Health.
+</p>
 
-<div class="card">
-<h3>Mental Health & Substance Use</h3>
-<p>Behavioral health, substance use disorders, and associated health outcomes.</p>
-</div>
-
-<div class="card">
-<h3>Population Health & Health Equity</h3>
-<p>Social determinants of health, healthcare disparities, and global disease burden.</p>
-</div>
-
-</div>
 </section>
+
+<!-- RESEARCH METHODS -->
+
+<section id="methods">
+
+<h2>Research Methods & Technical Skills</h2>
+
+<h3>Methodological Training</h3>
+
+<div class="tags">
+<span class="tag">Causal Inference</span>
+<span class="tag">Multilevel Regression</span>
+<span class="tag">Longitudinal Analysis</span>
+<span class="tag">Predictive Modeling</span>
+<span class="tag">Machine Learning</span>
+</div>
+
+<h3>Software & Tools</h3>
+
+<div class="tags">
+<span class="tag">SAS</span>
+<span class="tag">R</span>
+<span class="tag">Tableau</span>
+<span class="tag">Power BI</span>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
 
 <section id="education">
+
 <h2>Education</h2>
-<h3>PhD Candidate — Clinical Epidemiology</h3>
-<h3>Master of Public Health</h3>
-<p>Epidemiology and Biostatistics</p>
-<h3>Bachelor of Dental Surgery</h3>
+
+<div class="entry">
+<h3>Doctor of Philosophy (PhD), Epidemiology</h3>
+<p>Kent State University, College of Public Health</p>
+<p class="muted">Kent, Ohio, USA · In Progress</p>
+</div>
+
+<div class="entry">
+<h3>Master of Public Health (MPH), Epidemiology</h3>
+<p>Kent State University, College of Public Health</p>
+<p class="muted">Kent, Ohio, USA</p>
+</div>
+
+<div class="entry">
+<h3>Bachelor of Dental Surgery (BDS)</h3>
+<p>Narsinhbhai Patel Dental College and Hospital</p>
+<p class="muted">India</p>
+</div>
+
 </section>
+
+<!-- TEACHING -->
+
+<section id="teaching">
+
+<h2>Teaching Experience</h2>
+
+<div class="entry">
+
+<h3>Course Instructor</h3>
+
+<p>Department of Epidemiology and Biostatistics</p>
+
+<p>Kent State University, College of Public Health</p>
+
+<p class="muted">2020–2024</p>
+
+<p><strong>Courses:</strong></p>
+
+<ul>
+<li>Essentials of Epidemiology</li>
+<li>Introduction to Public Health</li>
+<li>Introduction to Global Health</li>
+</ul>
+
+<p>
+Delivered course instruction, facilitated discussions,
+supported student learning, and evaluated assignments
+and examinations.
+</p>
+
+</div>
+
+<div class="entry">
+
+<h3>Teaching Assistant</h3>
+
+<p>Department of Epidemiology and Biostatistics</p>
+
+<p>Kent State University, College of Public Health</p>
+
+<p class="muted">2020–2024</p>
+
+<p><strong>Courses:</strong></p>
+
+<ul>
+<li>Essentials of Epidemiology</li>
+<li>Fundamentals of Public Health Epidemiology</li>
+<li>Introductory Biostatistics</li>
+<li>Biostatistics in Public Health</li>
+</ul>
+
+<p>
+Supported graduate and undergraduate instruction through
+grading, student support, statistical guidance, and course
+material preparation.
+</p>
+
+</div>
+
+</section>
+
+<!-- PUBLICATIONS -->
 
 <section id="publications">
-<h2>Selected Publications</h2>
-<p>Publication portfolio coming soon.</p>
+
+<h2>Publications</h2>
+
+<details open>
+
+<summary>Journal Publications (7)</summary>
+
+<div class="publication-list">
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.63486/jpchr.26080901"
+target="_blank" rel="noopener">
+Ethics, discrimination, and dignity: a shared institutional
+failure in Indian healthcare.
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Journal of Public and Clinical Health Research.
+2026;2(1).
+</div>
+
+<a class="doi"
+href="https://doi.org/10.63486/jpchr.26080901"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.63486/jpchr.26060801"
+target="_blank" rel="noopener">
+Structural inequity in digital health: a compounding
+model of algorithmic bias across the
+data–model–deployment–governance pipeline.
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Journal of Public and Clinical Health Research.
+2026;2(1).
+</div>
+
+<a class="doi"
+href="https://doi.org/10.63486/jpchr.26060801"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.63486/jpchr.26100601"
+target="_blank" rel="noopener">
+Association of Household Water and Sanitation Disadvantage
+and Open Defecation with Moderate-to-Severe Anaemia
+Among Young Women in India: A Secondary Analysis of NFHS-5.
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Journal of Public and Clinical Health Research.
+2026;2(1):26100601.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.63486/jpchr.26100601"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.5455/JPHCM.20260724052021"
+target="_blank" rel="noopener">
+District-Level Association Between an Exploratory
+Cardiometabolic Burden Index and HMIS-Reported
+Public-Sector Diabetes and Hypertension Outpatient Counts
+in Gujarat, India: An Ecological Analysis.
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Journal of Public Health and Community Medicine.
+2026;5(4):339–351.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.5455/JPHCM.20260724052021"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.11604/pamj.2026.55.50.52826"
+target="_blank" rel="noopener">
+Fiduciary risk, corruption, and oversight in global
+health aid: governance interventions and accountability
+outcomes – a systematic review.
+</a>
+
+<div class="authors">
+Ibe G, Dania O, <strong>Nayak K</strong>, Baker L.
+</div>
+
+<div class="journal">
+Pan African Medical Journal. 2026;55:50.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.11604/pamj.2026.55.50.52826"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.52214/tfxj5r22"
+target="_blank" rel="noopener">
+Mapping evidence on toxic stress and emotional regulation
+in children living in India’s red-light districts:
+A scoping review.
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+The Columbia University Journal of Global Health.
+2026;16(1).
+</div>
+
+<a class="doi"
+href="https://doi.org/10.52214/tfxj5r22"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.36846/2472-1654-9.1.9002"
+target="_blank" rel="noopener">
+The accuracy of readability formulas in health content:
+a systematic review.
+</a>
+
+<div class="authors">
+Carter BU, <strong>Nayak K</strong>, Vembenil I.
+</div>
+
+<div class="journal">
+Journal of Health Care Communications. 2024;9(1):9002.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.36846/2472-1654-9.1.9002"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+</div>
+</details>
+
+<!-- GBD PUBLICATIONS -->
+
+<details open>
+
+<summary>GBD Collaborative Publications (11)</summary>
+
+<div class="publication-list">
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/j.lanprc.2026.100210"
+target="_blank" rel="noopener">
+Global, regional, and national type 1 diabetes burden:
+a systematic analysis of the Global Burden of Disease
+Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Type 1 Diabetes Collaborators
+</div>
+
+<div class="journal">
+The Lancet Primary Care. 30 November 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/j.lanprc.2026.100210"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S1473-3099(26)00528-1"
+target="_blank" rel="noopener">
+Global, regional, and national dengue burden, 1990–2023:
+a systematic analysis from the Global Burden of Disease
+Study 2023.
+</a>
+
+<div class="authors">GBD 2023 Dengue Collaborators</div>
+
+<div class="journal">
+The Lancet Infectious Diseases. 30 October 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S1473-3099(26)00528-1"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1038/s41591-026-04661-7"
+target="_blank" rel="noopener">
+Global and regional burden of measles and vaccine
+coverage among children under 5 years, 1990–2023:
+a Global Burden of Disease Study.
+</a>
+
+<div class="authors">GBD 2023 Measles Collaborators</div>
+
+<div class="journal">
+Nature Medicine. 21 October 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1038/s41591-026-04661-7"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S2352-4642(26)00163-X"
+target="_blank" rel="noopener">
+Adolescent health across Asia Pacific, 2000–23:
+a systematic analysis for the Global Burden of Disease
+Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Asia Pacific Adolescent Health Collaborators
+</div>
+
+<div class="journal">
+The Lancet Child &amp; Adolescent Health. 1 October 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S2352-4642(26)00163-X"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/j.langlo.2026.104043"
+target="_blank" rel="noopener">
+Global, regional, and national burden of exposure to
+chewing tobacco, 1990–2023: a systematic analysis of
+the Global Burden of Disease Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Chewing Tobacco Collaborators
+</div>
+
+<div class="journal">
+The Lancet Global Health. 30 September 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/j.langlo.2026.104043"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S2468-2667(26)00168-4"
+target="_blank" rel="noopener">
+Global, regional, and national prevalence of second-hand
+smoke and attributable disease burden in 204 countries
+and territories, 1990–2023: a systematic analysis for
+the Global Burden of Disease Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Second-hand Smoke Collaborators
+</div>
+
+<div class="journal">
+The Lancet Public Health. 7 September 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S2468-2667(26)00168-4"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S2468-2667(26)00145-3"
+target="_blank" rel="noopener">
+Measuring the composition and availability of human
+resources for health by sex in 204 countries and
+territories, 1990–2023, and workforce gaps for universal
+health coverage: a systematic analysis for the Global
+Burden of Disease Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Human Resources for Health Collaborators
+</div>
+
+<div class="journal">
+The Lancet Public Health. 18 August 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S2468-2667(26)00145-3"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S2352-3018(26)00147-5"
+target="_blank" rel="noopener">
+Global, regional, and national burden of HIV/AIDS,
+1990–2023, with the estimated burden attributable to
+intimate partner violence and forecasted impacts of
+funding cuts through 2030: results from the Global
+Burden of Disease Study 2023.
+</a>
+
+<div class="authors">GBD 2023 HIV Collaborators</div>
+
+<div class="journal">
+The Lancet HIV. 18 August 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S2352-3018(26)00147-5"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S2468-2667(26)00143-X"
+target="_blank" rel="noopener">
+Global and regional progress towards reduced burden
+of oral conditions between 2019 and 2023: a systematic
+analysis for the Global Burden of Disease Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Oral Disorders Collaborators
+</div>
+
+<div class="journal">
+The Lancet Public Health. 18 August 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S2468-2667(26)00143-X"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S2468-2667(26)00141-6"
+target="_blank" rel="noopener">
+Global, regional, and national burden of road injuries:
+a systematic analysis for the Global Burden of Disease
+Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 Road Injuries Collaborators
+</div>
+
+<div class="journal">
+The Lancet Public Health. 20 July 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S2468-2667(26)00141-6"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1016/S1473-3099(26)00295-1"
+target="_blank" rel="noopener">
+Global, regional, and national burden of tuberculosis
+and multidrug-resistant tuberculosis by HIV status,
+1990–2023: a systematic analysis for the Global Burden
+of Disease Study 2023.
+</a>
+
+<div class="authors">
+GBD 2023 TB HIV Collaborators
+</div>
+
+<div class="journal">
+The Lancet Infectious Diseases. 1 July 2026.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1016/S1473-3099(26)00295-1"
+target="_blank" rel="noopener">DOI / Article ↗</a>
+
+</article>
+
+</div>
+</details>
+
+<p>
+<a href="https://bit.ly/43IPcgb"
+target="_blank" rel="noopener">
+View complete publication list on Google Scholar ↗
+</a>
+</p>
+
 </section>
+
+<!-- SCIENTIFIC PRESENTATIONS -->
+
+<section id="presentations">
+
+<h2>Scientific Presentations</h2>
+
+<details open>
+
+<summary>Published Conference Abstracts (2)</summary>
+
+<div class="publication-list">
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1097/01.EDE.0001193404.90148.2A"
+target="_blank" rel="noopener">
+Access to improved drinking water and anemia severity
+among young women in India: a cross-sectional analysis
+of the National Family Health Survey–5 (2019–2021).
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Epidemiology. 2026;37(1S):7–8.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1097/01.EDE.0001193404.90148.2A"
+target="_blank" rel="noopener">DOI / Abstract ↗</a>
+
+</article>
+
+<article class="publication">
+
+<a class="publication-title"
+href="https://doi.org/10.1097/01.EDE.0001193400.94555.28"
+target="_blank" rel="noopener">
+Primary care strategies for managing multimorbidity
+among adults aged 65+ in low-resource settings in
+Sub-Saharan Africa: a scoping review.
+</a>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Epidemiology. 2026;37(1S):7.
+</div>
+
+<a class="doi"
+href="https://doi.org/10.1097/01.EDE.0001193400.94555.28"
+target="_blank" rel="noopener">DOI / Abstract ↗</a>
+
+</article>
+
+</div>
+</details>
+
+<details>
+
+<summary>Oral Presentations (5)</summary>
+
+<div class="publication-list">
+
+<article class="publication">
+
+<div class="publication-title">
+Telehealth’s role in reducing maternal mortality
+in rural areas.
+</div>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+2026 PHI*con/NACCHO360. July 13–17, 2026;
+Louisville, Kentucky.
+</div>
+
+<div class="muted">On-demand/digital presentation.</div>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-title">
+Influence of age at first marriage on women’s
+decision-making autonomy in India: findings from
+the National Family Health Survey–5 (2019–2021).
+</div>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+2026 PHI*con/NACCHO360. July 13–17, 2026;
+Louisville, Kentucky.
+</div>
+
+<div class="muted">On-demand/digital presentation.</div>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-title">
+Impact of AI-driven health chatbots on public health behavior.
+</div>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+2026 PHI*con/NACCHO360. July 13–17, 2026;
+Louisville, Kentucky.
+</div>
+
+<div class="muted">On-demand/digital presentation.</div>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-title">
+Modifiable environmental stressors and public health
+inequities: a systematic review of light at night,
+greenspace, and neighborhood socioeconomics.
+</div>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+2026 UAID Health Equity Leadership Conference.
+</div>
+
+</article>
+
+<article class="publication">
+
+<div class="publication-title">
+Association between electronic cigarette use and HIV
+risk behavior among U.S. adults: perspectives across
+age, race, and gender.
+</div>
+
+<div class="authors">
+<strong>Nayak K</strong>, Cheruvu VK.
+</div>
+
+<div class="journal">
+American Public Health Association 2021 Annual
+Meeting and Expo. Abstract #507141.
+</div>
+
+</article>
+
+</div>
+</details>
+
+<details>
+
+<summary>Poster Presentations (1)</summary>
+
+<div class="publication-list">
+
+<article class="publication">
+
+<div class="publication-title">
+Association between low food access and fruit and
+vegetable intake among Ohio adults: insights from
+the 2021 Behavioral Risk Factor Surveillance System.
+</div>
+
+<div class="authors"><strong>Nayak K.</strong></div>
+
+<div class="journal">
+Ohio Public Health Association Annual Conference.
+</div>
+
+<div class="muted">Poster presentation.</div>
+
+</article>
+
+</div>
+</details>
+
+</section>
+
+<!-- HONORS AND AWARDS -->
+
+<section id="honors">
+
+<h2>Honors & Awards</h2>
+
+<div class="award">
+
+<strong>Ohio State Senatorial Citation</strong>
+
+<p>Public Health</p>
+
+</div>
+
+<div class="award">
+
+<strong>Guinness World Records Recipient</strong>
+
+<p>Largest Dental Check-Up, Dental College, India.</p>
+
+</div>
+
+</section>
+
+<!-- LEADERSHIP -->
 
 <section id="roles">
+
 <h2>Roles & Leadership</h2>
-<h3>Senior Collaborator</h3>
-<p>Global Burden of Disease Study</p>
-<p>Institute for Health Metrics and Evaluation</p>
+
+<div class="role">
+
+<strong>Program Chair</strong>
+
+<p>American Public Health Association (APHA)</p>
+
+</div>
+
+<div class="role">
+
+<strong>President</strong>
+
+<p>Delta Omega — Epsilon-Gamma Chapter</p>
+
+</div>
+
+<div class="role">
+
+<strong>Public Health Consultant</strong>
+
+<p>Ohio Public Health Association</p>
+
+</div>
+
+<div class="role">
+
+<strong>Exam Content / Item Writer</strong>
+
+<p>National Board of Public Health Examiners</p>
+
+</div>
+
 </section>
 
+</main>
+
+<!-- FOOTER -->
+
 <footer>
-<p>Kinjal Nayak | Academic & Research Portfolio</p>
+
+<strong>KINJAL NAYAK</strong>
+
+<p>Epidemiologist | Health Data Scientist</p>
+
+<p>
+
+<a href="mailto:drkinjalnayak@gmail.com">Email</a>
+
+&nbsp; | &nbsp;
+
+<a href="https://www.linkedin.com/in/kinjal-nayak/"
+target="_blank" rel="noopener">LinkedIn</a>
+
+&nbsp; | &nbsp;
+
+<a href="https://bit.ly/43IPcgb"
+target="_blank" rel="noopener">Google Scholar</a>
+
+</p>
+
+<p>Academic & Research Portfolio</p>
+
 </footer>
 
 </body>
